@@ -16,8 +16,8 @@
 - [x] Set `NEXT_PUBLIC_SITE_URL=https://www.jpmortgagesolutions.uk` in the production environment.
 - [x] Deploy the production branch to the `jp-mortgage-production` Lightsail instance at static IP `18.134.38.213`.
 - [x] Restrict the Lightsail firewall to public HTTP/HTTPS and Lightsail browser-based SSH; enable automatic snapshots.
-- [ ] Point the IONOS apex and `www` A records to `18.134.38.213`, and remove the old apex AAAA record.
-- [ ] Issue and verify the Let's Encrypt certificate after the DNS change has propagated.
+- [x] Point the IONOS apex and `www` A records to `18.134.38.213`, and remove the old apex AAAA record.
+- [x] Issue and verify the Let's Encrypt certificate; HTTP redirects to HTTPS and automatic renewal passes its dry run.
 - [x] Confirm the telephone number and add the verified public email, legal business name and address.
 - [ ] Review the privacy notice with the actual processor, retention, lawful-basis and contact details.
 
