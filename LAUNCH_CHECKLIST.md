@@ -12,8 +12,12 @@
 
 ## Technically complete but awaiting configuration
 
-- [ ] Verify `jpmortgagesolutions.uk` in Amazon SES, request production access, configure least-privilege credentials and verify contact delivery end to end.
-- [ ] Set the verified production `NEXT_PUBLIC_SITE_URL` so absolute sitemap URLs and metadata base are emitted.
+- [x] Verify `jpmortgagesolutions.uk` and DKIM in Amazon SES, configure dedicated least-privilege credentials and verify contact delivery end to end.
+- [x] Set `NEXT_PUBLIC_SITE_URL=https://www.jpmortgagesolutions.uk` in the production environment.
+- [x] Deploy the production branch to the `jp-mortgage-production` Lightsail instance at static IP `18.134.38.213`.
+- [x] Restrict the Lightsail firewall to public HTTP/HTTPS and Lightsail browser-based SSH; enable automatic snapshots.
+- [ ] Point the IONOS apex and `www` A records to `18.134.38.213`, and remove the old apex AAAA record.
+- [ ] Issue and verify the Let's Encrypt certificate after the DNS change has propagated.
 - [x] Confirm the telephone number and add the verified public email, legal business name and address.
 - [ ] Review the privacy notice with the actual processor, retention, lawful-basis and contact details.
 
@@ -32,8 +36,8 @@
 
 ## Before publishing this branch
 
-- [ ] Test the configured contact delivery using a non-sensitive test enquiry.
+- [x] Test the configured contact delivery using a non-sensitive test enquiry (SES returned `202 Accepted`).
 - [ ] Perform mobile and keyboard testing on the deployed environment.
-- [ ] Run `npm test` and `npm run build`.
-- [ ] Review the deployment's environment variables and hosting security headers.
+- [x] Run lint, typecheck, all 9 automated tests and the production build locally and on Lightsail.
+- [x] Review the deployment's environment variables, file permissions, reverse proxy and hosting security headers.
 - [ ] Have an authorised mortgage-compliance reviewer sign off the final site.
