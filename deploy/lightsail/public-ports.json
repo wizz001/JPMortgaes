@@ -1,0 +1,22 @@
+[
+  {
+    "fromPort": 22,
+    "toPort": 22,
+    "protocol": "tcp",
+    "cidrListAliases": ["lightsail-connect"]
+  },
+  {
+    "fromPort": 80,
+    "toPort": 80,
+    "protocol": "tcp",
+    "cidrs": ["0.0.0.0/0"],
+    "ipv6Cidrs": ["::/0"]
+  },
+  {
+    "fromPort": 443,
+    "toPort": 443,
+    "protocol": "tcp",
+    "cidrs": ["0.0.0.0/0"],
+    "ipv6Cidrs": ["::/0"]
+  }
+]

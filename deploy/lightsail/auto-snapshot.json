@@ -1,0 +1,6 @@
+{
+  "addOnType": "AutoSnapshot",
+  "autoSnapshotAddOnRequest": {
+    "snapshotTimeOfDay": "02:00"
+  }
+}

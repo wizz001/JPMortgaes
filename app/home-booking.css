@@ -1,0 +1,20 @@
+.home-booking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.home-booking-actions .btn-outline {
+  color: #fff;
+}
+
+@media (max-width: 560px) {
+  .home-booking-actions {
+    display: grid;
+  }
+
+  .home-booking-actions .btn {
+    width: 100%;
+  }
+}

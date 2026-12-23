@@ -12,9 +12,9 @@
 
 ## Technically complete but awaiting configuration
 
-- [ ] Configure `CONTACT_DELIVERY_WEBHOOK_URL` to an approved server-side email or CRM receiver and verify delivery end to end.
+- [ ] Verify `jpmortgagesolutions.uk` in Amazon SES, request production access, configure least-privilege credentials and verify contact delivery end to end.
 - [ ] Set the verified production `NEXT_PUBLIC_SITE_URL` so absolute sitemap URLs and metadata base are emitted.
-- [ ] Confirm the telephone number and add the verified public email, legal business name and address.
+- [x] Confirm the telephone number and add the verified public email, legal business name and address.
 - [ ] Review the privacy notice with the actual processor, retention, lawful-basis and contact details.
 
 ## Awaiting external integration

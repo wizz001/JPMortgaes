@@ -1,0 +1,24 @@
+[Unit]
+Description=JP Mortgage Solutions Next.js application
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jp-mortgage
+Group=jp-mortgage
+WorkingDirectory=/srv/jp-mortgage/current
+EnvironmentFile=/etc/jp-mortgage.env
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=full
+ReadWritePaths=/srv/jp-mortgage/current/.next
+
+[Install]
+WantedBy=multi-user.target

@@ -1,3 +1,3 @@
 'use client';
-import Link from 'next/link';import {ArrowRight} from 'lucide-react';
-export default function ServiceEnquiryLink({service,children='Discuss your options'}:{service:string;children?:string}){return <Link className="btn btn-pink" href="/contact" onClick={()=>sessionStorage.setItem('jp-selected-service',service)}>{children}<ArrowRight size={17}/></Link>}
+import Link from 'next/link';import {ArrowRight,CalendarDays} from 'lucide-react';
+export default function ServiceEnquiryLink({service,children='Discuss your options'}:{service:string;children?:string}){return <div style={{display:'flex',flexWrap:'wrap',alignItems:'center',gap:18}}><Link className="btn btn-pink" href="/contact" onClick={()=>sessionStorage.setItem('jp-selected-service',service)}>{children}<ArrowRight size={17}/></Link><Link href="/book-appointment" style={{display:'inline-flex',alignItems:'center',gap:7,marginTop:12,color:'var(--green)',fontSize:'.88rem',fontWeight:700,textDecoration:'underline',textUnderlineOffset:4}}>Book a free consultation <CalendarDays size={16}/></Link></div>}
