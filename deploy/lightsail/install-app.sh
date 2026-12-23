@@ -1,5 +1,5 @@
-#!/usr/bin/env bash
-set -euo pipefail
+#!/bin/sh
+set -eu
 
 if [ "$#" -ne 1 ]; then
   echo "Usage: sudo ./install-app.sh /path/to/source"

@@ -13,6 +13,7 @@ ExecStart=/usr/bin/node server.js
 Restart=on-failure
 RestartSec=5
 KillSignal=SIGTERM
+SuccessExitStatus=143
 TimeoutStopSec=30
 NoNewPrivileges=true
 PrivateTmp=true
