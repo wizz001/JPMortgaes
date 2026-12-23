@@ -31,7 +31,7 @@ rsync -a --delete \
   "$source_dir/" "$build_dir/"
 chown -R jp-mortgage:jp-mortgage "$build_dir"
 
-sudo -u jp-mortgage bash -c "set -a; source /etc/jp-mortgage.env; set +a; cd '$build_dir'; npm ci; npm run check"
+sudo -u jp-mortgage bash -c "set -a; source /etc/jp-mortgage.env; set +a; cd '$build_dir'; npm ci --include=dev; npm run check"
 sudo -u jp-mortgage install -d "$build_dir/.next/standalone/public" "$build_dir/.next/standalone/.next"
 sudo -u jp-mortgage rsync -a "$build_dir/public/" "$build_dir/.next/standalone/public/"
 sudo -u jp-mortgage rsync -a "$build_dir/.next/static/" "$build_dir/.next/standalone/.next/static/"
